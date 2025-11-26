@@ -1,11 +1,7 @@
 import * as React from "react";
 import Box from "@mui/material/Box";
-import MenuIcon from "@mui/icons-material/Menu";
 import { createTheme, styled, ThemeProvider } from "@mui/material/styles";
-
 import CssBaseline from "@mui/material/CssBaseline";
-import Typography from "@mui/material/Typography";
-
 import SideBar from "./components/SideBar";
 import TopBar from "./components/TopBar";
 import { getDesignTokens } from "./theme";

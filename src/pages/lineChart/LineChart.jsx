@@ -1,11 +1,11 @@
-import { Box, useTheme } from "@mui/material";
+import Header from "../../components/Header";
 import Line from "./Line";
-
+import { Box } from "@mui/material";
 export default function LineChart() {
-  const theme = useTheme();
   return (
-    <Box sx={{ height: "75vh" }}>
-      <Line theme={theme} />
+    <Box>
+      <Header title="LINE CHART" subTitle="Line Chart Visualization" />
+      <Line />
     </Box>
   );
 }

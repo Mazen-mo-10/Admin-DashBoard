@@ -2,6 +2,7 @@ import { Alert, Box, Button, MenuItem, Stack, TextField } from "@mui/material";
 import { useForm } from "react-hook-form";
 import Snackbar from "@mui/material/Snackbar";
 import React from "react";
+import Header from "../../components/Header";
 
 const regEmail =
   /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
@@ -59,6 +60,7 @@ export default function FormPage() {
       noValidate
       autoComplete="off"
     >
+      <Header title="CREATE USER" subTitle="Create a New User Profile" />
       <Stack sx={{ gap: 2 }} direction={"row"}>
         <TextField
           error={Boolean(errors.firstName)}

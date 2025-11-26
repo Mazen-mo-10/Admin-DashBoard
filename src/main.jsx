@@ -19,6 +19,7 @@ import PieChart from "./pages/pieChart/PieChart";
 import LineChart from "./pages/lineChart/LineChart";
 import Form from "./pages/form/Form";
 import Contacts from "./pages/contacts/Contacts";
+import NotFound from "./pages/NotFound/NotFound";
 const router = createBrowserRouter(
   createRoutesFromElements(
     <Route path="/" element={<App />}>
@@ -33,6 +34,7 @@ const router = createBrowserRouter(
       <Route path="/line" element={<LineChart />} />
       <Route path="/form" element={<Form />} />
       <Route path="/calendar" element={<Calendar />} />
+      <Route path="*" element={<NotFound seconds={10} />} />
     </Route>
   )
 );

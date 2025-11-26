@@ -3,6 +3,7 @@ import { Box } from "@mui/material";
 import { DataGrid } from "@mui/x-data-grid";
 import CustomToolbar from "./CustomToolbar";
 import { columns as originalColumns, rows as originalRows } from "./data";
+import Header from "../../components/Header";
 
 // Helper: CSV export
 function downloadCSV(filename, text) {
@@ -66,6 +67,8 @@ export default function Contacts() {
   return (
     <Box sx={{ height: 650, width: "98%", mx: "auto" }}>
       {/* toolbar above grid */}
+      <Header title="Contacts" subTitle="Contacts Information" />
+
       <CustomToolbar
         onSearch={setSearch}
         // @ts-ignore

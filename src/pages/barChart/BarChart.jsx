@@ -1,10 +1,10 @@
-import { Box, useTheme } from "@mui/material";
+import Header from "../../components/Header";
 import { Bar } from "./Bar";
 export default function BarChart() {
-  const theme = useTheme();
   return (
-    <Box sx={{ height: "75vh" }}>
-      <Bar theme={theme} />
-    </Box>
+    <>
+      <Header title="BAR CHART" subTitle="Simple Bar Chart Example" />
+      <Bar />
+    </>
   );
 }

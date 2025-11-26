@@ -6,6 +6,7 @@ import {
   LockOpenOutlined,
   SecurityOutlined,
 } from "@mui/icons-material";
+import Header from "../../components/Header";
 
 export default function Team() {
   const theme = useTheme();
@@ -101,6 +102,8 @@ export default function Team() {
 
   return (
     <Box sx={{ height: 600, width: "98%", mx: "auto" }}>
+      <Header title="Team" subTitle="Our Team" />
+
       <DataGrid
         rows={rows}
         // @ts-ignore

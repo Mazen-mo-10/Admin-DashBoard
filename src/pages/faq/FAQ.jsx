@@ -4,6 +4,7 @@ import AccordionDetails from "@mui/material/AccordionDetails";
 import Typography from "@mui/material/Typography";
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import Stack from "@mui/material/Stack";
+import Header from "../../components/Header";
 
 export default function FAQ() {
   const faqList = [
@@ -61,6 +62,7 @@ export default function FAQ() {
 
   return (
     <Stack gap={2} direction={"column"}>
+      <Header title="FAQ" subTitle="Frequently Asked Questions" />
       {faqList.map((item, index) => (
         <Accordion key={index} defaultExpanded={index === 0}>
           <AccordionSummary
